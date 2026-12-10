@@ -30,7 +30,7 @@ This project was developed as part of my Artificial Intelligence Engineer intern
 - GitHub
   
 Open the Project
-   [AI Code Reviewer - Live Demo](https://ai-code-reviewer-gcmj9kedj-aryansingh8107696744s-projects.vercel.app)  
+   [AI Code Reviewer - Live Demo](http://127.0.0.1:5000)
 ### 🔑 API Key
 
 An API key is required to run the AI review functionality locally.
